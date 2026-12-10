@@ -1,0 +1,14 @@
+﻿{
+  "tasks": [
+    {
+      "label": "Run Hello World Java",
+      "type": "shell",
+      "command": "javac \"helloworld .java\" && java HelloWorld",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "inAgents": true,
+      "problemMatcher": []
+    }
+  ]
+}
